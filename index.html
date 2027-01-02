@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
        <meta name="viewport"
        content="width=device-width, initial-scale=1.0">
-       <title>Technical Solutions</title>
+       <title>Technical Solution</title>
 
 <style>
     html{
@@ -46,7 +46,7 @@
 
         display: flex;
         align-items: center;
-        justify-content: center;
+        justify-content: space-between;
         gap: 35px;
 
         position: sticky;
@@ -67,6 +67,17 @@
         color: #87ceeb;
         transition: color 0.3s ease;
     }
+    .nav-logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
 .services-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -148,6 +159,17 @@
     display: flex;
     gap: 15px;
     flex-wrap: wrap;
+}
+.hero-phone {
+    margin: 18px 0 0 !important;
+    font-size: 16px !important;
+    color: white;
+}
+
+.hero-phone a {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
 }
 
 .hero-button{
@@ -254,6 +276,21 @@ footer p {
 }
 .whatsapp-button:hover {
     background-color: #1da851;
+    transform: translateY(-3px);
+}
+.call-button {
+    display: inline-block;
+    background-color: #1b5685;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.call-button:hover {
+    background-color: #12345a;
     transform: translateY(-3px);
 }
 .contact-form {
@@ -502,32 +539,84 @@ footer p {
     }
 
 }
+
+.service-area {
+    background-color: #12345a;
+    color: white;
+    padding: 45px 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.service-area h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.service-area p {
+    color: #e6edf5;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+.service-location {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #1b5685;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin: 15px 0;
+    color: white;
+}
+
 </style>
 </head>
 <body>
 
     <nav>
+    <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="Technical Solution Logo">
+    </a>
+
+    <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
-    </nav>
+    </div>
+</nav>
 
 <section class="hero" id="home"> 
-    <div class="hero-content"> 
-    <h1>Technical Solutions</h1>
-    <p>Reliable DStv, CCTV, security and installation services for your home and business</p>
-     <div class="hero-buttons">
-        <a href="#contact"
-    class="hero-button">Get a Quote</a>
-<a href="https://wa.me/27727959294"
-  class="whatsapp-button"
-  target="_blank"> 
-    Chat with us
-</a>
-     </div>
-    
+    <div class="hero-content">
 
-</div>
+        <h1>Technical Solution</h1>
+        <p>Reliable DStv, CCTV, security and installation services for your home and business</p>
+    <div class="hero-buttons">
+
+    <a href="#contact" class="hero-button">
+        Get a Quote
+    </a>
+
+    <a href="https://wa.me/27727959294"
+       class="whatsapp-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        Chat with us
+    </a>
+
+    <a href="tel:+27727959294" class="call-button">
+        Call Now
+    </a>
+ </div>
+     <p class="hero-phone">
+            Call us: <a href="tel:+27727959294">072 795 9294</a>
+        </p>
+
+    </div>
 </section>
 
     <section class="services-section">
@@ -537,13 +626,14 @@ footer p {
 
  <div class="services-container">
 
-    <div class="service-card">
-         <img src="dish.jpg"
-        alt="Professional DStv satellite dish installation">
-        <h3>DStv Installation</h3>
-        <p>Professional DStv Installation and setup.</p>
-       
-    </div> 
+   <div class="service-card">
+    <img src="dish.jpg"
+    alt="Professional DStv satellite dish installation">
+
+    <h3>DStv & OpenView Services</h3>
+
+    <p>DStv installation, Extra View setup, Signal related problems and OpenView HD installation.</p>
+</div>
 
     <div class="service-card">
         <img src="cctv.jpg"
@@ -588,6 +678,28 @@ footer p {
 
 </div>
 </section>
+
+<section class="service-area">
+
+    <h2>We Come to You!</h2>
+
+    <p>
+        Need professional technical assistance?
+        We travel to your home or business to provide
+        reliable installation and technical services.
+    </p>
+
+    <div class="service-location">
+        <span>📍</span>
+        <strong>Serving Areas Around Cape Town</strong>
+    </div>
+
+    <p>
+        Contact us to arrange a visit at your location.
+    </p>
+
+</section>
+
 <section class="why-choose-us">
 
     <h2>Why Choose Us?</h2>
@@ -663,7 +775,7 @@ footer p {
     <label for="service">Which service do you need?</label>
     <select id="service" required>
         <option value="">Select a service</option>
-        <option value="DStv Installation">DStv Installation</option>
+        <option value="DStv Installation">DStv & OpenView Services</option>
         <option value="CCTV Installation">CCTV Installation</option>
         <option value="Electric Fencing">Electric Fencing</option>
         <option value="Alarm Systems">Alarm Systems</option>
@@ -683,7 +795,7 @@ footer p {
 <p id="form-status" role="status" aria-live="polite"></p>
 </section>
 <footer>
-    <p>© 2026 Technical Solutions. All rights reserved</p>
+    <p>© 2027 Technical Solution. All rights reserved</p>
     <p>Professional technical services you can trust.</p>
 </footer>
 <script>
